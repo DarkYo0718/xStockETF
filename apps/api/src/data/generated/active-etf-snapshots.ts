@@ -1,7 +1,7 @@
 import type { ActiveEtfDataset } from "../active-etf-dataset.js";
 
 export const generatedActiveEtfDataset: ActiveEtfDataset = {
-  "generatedAt": "2026-12-23T02:15:24.150Z",
+  "generatedAt": "2026-12-24T02:33:23.871Z",
   "source": [
     "tw.stock.yahoo.com/quote/*/holding"
   ],
